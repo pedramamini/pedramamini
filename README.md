@@ -38,9 +38,52 @@ Citations
 * https://scholar.google.com/citations?user=MiyXXM8AAAAJ
 
 ## Code
-* https://github.com/pedramamini
-* https://gist.github.com/pedramamini
-* http://pedramamini.com/code/
+[GitHub](https://github.com/pedramamini) · [Gists](https://gist.github.com/pedramamini) · [pedramamini.com/code](http://pedramamini.com/code/)
+
+### 🤖 AI Agents & Orchestration
+| Project | Description | Stars |
+| --- | --- | --- |
+| [Maestro](https://github.com/RunMaestro/Maestro) | Agent orchestration command center. Run a fleet of AI coding agents from one keyboard-first desktop app. [runmaestro.ai](https://runmaestro.ai) | ![](https://img.shields.io/github/stars/RunMaestro/Maestro?style=flat-square&color=9146FF&label=) |
+| [Maestro-Playbooks](https://github.com/RunMaestro/Maestro-Playbooks) | Ready-to-run Auto Run playbooks for Maestro. | ![](https://img.shields.io/github/stars/RunMaestro/Maestro-Playbooks?style=flat-square&color=9146FF&label=) |
+| [Maestro-Relay](https://github.com/RunMaestro/Maestro-Relay) | Discord bot for chatting with your Maestro agents. | ![](https://img.shields.io/github/stars/RunMaestro/Maestro-Relay?style=flat-square&color=9146FF&label=) |
+| [Mnemosyne](https://github.com/pedramamini/Mnemosyne) | A research agent per topic, with its own sandboxed computer and a memory that compounds. | ![](https://img.shields.io/github/stars/pedramamini/Mnemosyne?style=flat-square&color=9146FF&label=) |
+
+### 🔌 MCP & Personal Knowledge
+| Project | Description | Stars |
+| --- | --- | --- |
+| [GranolaMCP](https://github.com/pedramamini/GranolaMCP) | Programmatic, CLI, and MCP access to Granola.ai meeting data. | ![](https://img.shields.io/github/stars/pedramamini/GranolaMCP?style=flat-square&color=9146FF&label=) |
+| [RSSidian](https://github.com/pedramamini/RSSidian) | MCP-capable RSS ingestion and summarization to Markdown. | ![](https://img.shields.io/github/stars/pedramamini/RSSidian?style=flat-square&color=9146FF&label=) |
+| [Podsidian](https://github.com/pedramamini/Podsidian) | MCP-capable Apple Podcasts transcription and summarization to Markdown. | ![](https://img.shields.io/github/stars/pedramamini/Podsidian?style=flat-square&color=9146FF&label=) |
+| [RewindMCP](https://github.com/pedramamini/RewindMCP) | Python library, CLI, and MCP server over the Rewind.ai SQLite database. | ![](https://img.shields.io/github/stars/pedramamini/RewindMCP?style=flat-square&color=9146FF&label=) |
+| [WisprMCP](https://github.com/pedramamini/WisprMCP) | Programmatic, CLI, and MCP access to Wispr Flow data. | ![](https://img.shields.io/github/stars/pedramamini/WisprMCP?style=flat-square&color=9146FF&label=) |
+| [MCPeek](https://github.com/pedramamini/MCPeek) | Swiss army knife for AI hackers to explore MCP endpoints over HTTP/S and STDIO. | ![](https://img.shields.io/github/stars/pedramamini/MCPeek?style=flat-square&color=9146FF&label=) |
+
+### 🦠 Threat Intelligence & Malware Analysis
+| Project | Description | Stars |
+| --- | --- | --- |
+| [awesome-yara](https://github.com/pedramamini/awesome-yara) | Curated list of YARA rules, tools, and people. | ![](https://img.shields.io/github/stars/pedramamini/awesome-yara?style=flat-square&color=9146FF&label=) |
+| [ThreatIngestor](https://github.com/pedramamini/ThreatIngestor) | Extract and aggregate threat intelligence from feeds, social, and paste sites. | ![](https://img.shields.io/github/stars/pedramamini/ThreatIngestor?style=flat-square&color=9146FF&label=) |
+| [iocextract](https://github.com/pedramamini/iocextract) | Defanged Indicator of Compromise (IOC) extractor. | ![](https://img.shields.io/github/stars/pedramamini/iocextract?style=flat-square&color=9146FF&label=) |
+| [sandboxapi](https://github.com/pedramamini/sandboxapi) | Minimal, consistent Python API for malware sandbox integrations. | ![](https://img.shields.io/github/stars/pedramamini/sandboxapi?style=flat-square&color=9146FF&label=) |
+| [Malware-Analysis-Training](https://github.com/OpenRCE/Malware-Analysis-Training) | Retired malware analysis training materials, with [@erocarrera](https://github.com/erocarrera). | ![](https://img.shields.io/github/stars/OpenRCE/Malware-Analysis-Training?style=flat-square&color=9146FF&label=) |
+
+### 🔬 Reverse Engineering & Fuzzing (the Classics)
+| Project | Description | Stars |
+| --- | --- | --- |
+| [Sulley](https://github.com/OpenRCE/sulley) | Pure-Python, fully automated, unattended fuzzing framework. Lives on as [boofuzz](https://github.com/jtpereyda/boofuzz). | ![](https://img.shields.io/github/stars/OpenRCE/sulley?style=flat-square&color=9146FF&label=) |
+| [PaiMei](https://github.com/OpenRCE/paimei) | Reverse engineering framework in Python, unveiled at the first RECON. | ![](https://img.shields.io/github/stars/OpenRCE/paimei?style=flat-square&color=9146FF&label=) |
+| [PyDbg](https://github.com/OpenRCE/pydbg) | Pure-Python Win32 debugger interface. The engine under PaiMei and Sulley. | ![](https://img.shields.io/github/stars/OpenRCE/pydbg?style=flat-square&color=9146FF&label=) |
+
+### 🎨 Creativity / Expression / Fun
+| Project | Description | Stars |
+| --- | --- | --- |
+| [Hermanos Amini](https://github.com/pedramamini/HermanosAmini) | *Una obra psicodélica de los Hermanos Amini.* An infinite Día de los Muertos altar adrift in deep space. [Open the live piece](https://hermanosamini.com). | ![](https://img.shields.io/github/stars/pedramamini/HermanosAmini?style=flat-square&color=9146FF&label=) |
+| [asm-bots](https://github.com/pedramamini/asm-bots) | Core War, re-envisioned for 2026. | ![](https://img.shields.io/github/stars/pedramamini/asm-bots?style=flat-square&color=9146FF&label=) |
+
+### 🛠️ Utilities
+| Project | Description | Stars |
+| --- | --- | --- |
+| [lazy-cd](https://github.com/pedramamini/lazy-cd) | Path bookmarking for bash. Used all day, every day. | ![](https://img.shields.io/github/stars/pedramamini/lazy-cd?style=flat-square&color=9146FF&label=) |
 
 ## Digging Deeper
 For an older talk but of particular interest to the vulnerability and exploitation markets and history, see his presentation from EkoParty Buenos Aires 2009 titled "Mostrame la guita! Adventures in buying vulnerabilities":
